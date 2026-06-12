@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Speed Skipper",
+  "version": "1.0.0",
+  "description": "Speeds up YouTube ads by 16x and auto-clicks the skip button instantly.",
+  "host_permissions": [
+    "*://*.youtube.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
